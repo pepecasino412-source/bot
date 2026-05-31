@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToolBox — Free Online Tools</title>
+  <meta name="description" content="Free online tools: unit converters, calculators, text utilities, and more. Fast, simple, no sign-up required." />
+  <meta name="keywords" content="free online tools, unit converter, calculator, text tools, currency converter" />
+
+  <!-- Google AdSense placeholder — replace with your publisher ID -->
+  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="logo">⬡ ToolBox</a>
+      <ul class="nav-links">
+        <li><a href="#converters">Converters</a></li>
+        <li><a href="#calculators">Calculators</a></li>
+        <li><a href="#text">Text Tools</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <h1>Free Online Tools.<br/><span class="accent">No fuss. No login.</span></h1>
+      <p class="hero-sub">Converters, calculators, and utilities — ready to use instantly.</p>
+    </div>
+  </header>
+
+  <!-- AD BANNER TOP -->
+  <div class="container ad-slot">
+    <!-- AdSense ad unit -->
+    <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXX" data-ad-slot="XXXX" data-ad-format="auto" data-full-width-responsive="true"></ins> -->
+    <div class="ad-placeholder">Advertisement</div>
+  </div>
+
+  <!-- TOOLS GRID -->
+  <main class="container main-content">
+
+    <!-- SECTION: CONVERTERS -->
+    <section id="converters">
+      <h2 class="section-title">Converters</h2>
+      <div class="tools-grid">
+
+        <!-- UNIT CONVERTER -->
+        <div class="tool-card" id="unit-tool">
+          <div class="tool-header">
+            <span class="tool-icon">📐</span>
+            <h3>Unit Converter</h3>
+          </div>
+          <div class="tool-body">
+            <div class="row3">
+              <input type="number" id="unit-input" placeholder="Value" value="1" />
+              <select id="unit-from">
+                <optgroup label="Length">
+                  <option value="m">Meters</option>
+                  <option value="km">Kilometers</option>
+                  <option value="cm">Centimeters</option>
+                  <option value="mm">Millimeters</option>
+                  <option value="mi">Miles</option>
+                  <option value="yd">Yards</option>
+                  <option value="ft">Feet</option>
+                  <option value="in">Inches</option>
+                </optgroup>
+                <optgroup label="Weight">
+                  <option value="kg">Kilograms</option>
+                  <option value="g">Grams</option>
+                  <option value="lb">Pounds</option>
+                  <option value="oz">Ounces</option>
+                </optgroup>
+                <optgroup label="Temperature">
+                  <option value="c">Celsius</option>
+                  <option value="f">Fahrenheit</option>
+                  <option value="k">Kelvin</option>
+                </optgroup>
+              </select>
+              <select id="unit-to">
+                <optgroup label="Length">
+                  <option value="m">Meters</option>
+                  <option value="km">Kilometers</option>
+                  <option value="cm">Centimeters</option>
+                  <option value="mm">Millimeters</option>
+                  <option value="mi" selected>Miles</option>
+                  <option value="yd">Yards</option>
+                  <option value="ft">Feet</option>
+                  <option value="in">Inches</option>
+                </optgroup>
+                <optgroup label="Weight">
+                  <option value="kg">Kilograms</option>
+                  <option value="g">Grams</option>
+                  <option value="lb">Pounds</option>
+                  <option value="oz">Ounces</option>
+                </optgroup>
+                <optgroup label="Temperature">
+                  <option value="c">Celsius</option>
+                  <option value="f">Fahrenheit</option>
+                  <option value="k">Kelvin</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="result-box" id="unit-result">0.000621 mi</div>
+          </div>
+        </div>
+
+        <!-- CURRENCY CONVERTER (static rates) -->
+        <div class="tool-card" id="currency-tool">
+          <div class="tool-header">
+            <span class="tool-icon">💱</span>
+            <h3>Currency Converter</h3>
+          </div>
+          <div class="tool-body">
+            <div class="row3">
+              <input type="number" id="curr-input" placeholder="Amount" value="100" />
+              <select id="curr-from">
+                <option value="USD">USD 🇺🇸</option>
+                <option value="EUR">EUR 🇪🇺</option>
+                <option value="GBP">GBP 🇬🇧</option>
+                <option value="JPY">JPY 🇯🇵</option>
+                <option value="CAD">CAD 🇨🇦</option>
+                <option value="AUD">AUD 🇦🇺</option>
+                <option value="CHF">CHF 🇨🇭</option>
+                <option value="CNY">CNY 🇨🇳</option>
+                <option value="MXN">MXN 🇲🇽</option>
+                <option value="BRL">BRL 🇧🇷</option>
+              </select>
+              <select id="curr-to">
+                <option value="USD">USD 🇺🇸</option>
+                <option value="EUR" selected>EUR 🇪🇺</option>
+                <option value="GBP">GBP 🇬🇧</option>
+                <option value="JPY">JPY 🇯🇵</option>
+                <option value="CAD">CAD 🇦🇺</option>
+                <option value="AUD">AUD 🇦🇺</option>
+                <option value="CHF">CHF 🇨🇭</option>
+                <option value="CNY">CNY 🇨🇳</option>
+                <option value="MXN">MXN 🇲🇽</option>
+                <option value="BRL">BRL 🇧🇷</option>
+              </select>
+            </div>
+            <div class="result-box" id="curr-result">92.00 EUR</div>
+            <p class="tool-note">* Approximate rates. Updated periodically.</p>
+          </div>
+        </div>
+
+        <!-- TEMPERATURE CONVERTER -->
+        <div class="tool-card" id="temp-tool">
+          <div class="tool-header">
+            <span class="tool-icon">🌡️</span>
+            <h3>Temperature Converter</h3>
+          </div>
+          <div class="tool-body">
+            <div class="temp-row">
+              <div class="temp-group">
+                <label>Celsius (°C)</label>
+                <input type="number" id="temp-c" value="0" />
+              </div>
+              <div class="temp-group">
+                <label>Fahrenheit (°F)</label>
+                <input type="number" id="temp-f" value="32" />
+              </div>
+              <div class="temp-group">
+                <label>Kelvin (K)</label>
+                <input type="number" id="temp-k" value="273.15" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- AD MID -->
+    <div class="ad-slot">
+      <!-- AdSense ad unit -->
+      <div class="ad-placeholder">Advertisement</div>
+    </div>
+
+    <!-- SECTION: CALCULATORS -->
+    <section id="calculators">
+      <h2 class="section-title">Calculators</h2>
+      <div class="tools-grid">
+
+        <!-- PERCENTAGE CALCULATOR -->
+        <div class="tool-card">
+          <div class="tool-header">
+            <span class="tool-icon">%</span>
+            <h3>Percentage Calculator</h3>
+          </div>
+          <div class="tool-body">
+            <div class="pct-tabs">
+              <button class="tab-btn active" data-tab="pct1">% of number</button>
+              <button class="tab-btn" data-tab="pct2">% change</button>
+              <button class="tab-btn" data-tab="pct3">X is % of Y</button>
+            </div>
+            <div id="pct1" class="tab-panel active">
+              <div class="inline-row">
+                <input type="number" id="pct1-pct" value="15" style="width:70px" /> %  of
+                <input type="number" id="pct1-num" value="200" style="width:90px" />
+              </div>
+              <div class="result-box" id="pct1-result">= 30</div>
+            </div>
+            <div id="pct2" class="tab-panel">
+              <div class="inline-row">
+                From <input type="number" id="pct2-from" value="80" style="width:80px" />
+                to <input type="number" id="pct2-to" value="100" style="width:80px" />
+              </div>
+              <div class="result-box" id="pct2-result">+25.00%</div>
+            </div>
+            <div id="pct3" class="tab-panel">
+              <div class="inline-row">
+                <input type="number" id="pct3-x" value="30" style="width:70px" /> is % of
+                <input type="number" id="pct3-y" value="200" style="width:80px" />
+              </div>
+              <div class="result-box" id="pct3-result">= 15.00%</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BMI CALCULATOR -->
+        <div class="tool-card">
+          <div class="tool-header">
+            <span class="tool-icon">⚖️</span>
+            <h3>BMI Calculator</h3>
+          </div>
+          <div class="tool-body">
+            <div class="two-col">
+              <div>
+                <label>Weight (kg)</label>
+                <input type="number" id="bmi-weight" value="70" />
+              </div>
+              <div>
+                <label>Height (cm)</label>
+                <input type="number" id="bmi-height" value="175" />
+              </div>
+            </div>
+            <div class="result-box" id="bmi-result">BMI: 22.9 — Normal</div>
+            <div class="bmi-bar-wrap">
+              <div class="bmi-bar">
+                <div class="bmi-seg under">Under</div>
+                <div class="bmi-seg normal">Normal</div>
+                <div class="bmi-seg over">Over</div>
+                <div class="bmi-seg obese">Obese</div>
+              </div>
+              <div class="bmi-needle" id="bmi-needle" style="left:41%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AGE CALCULATOR -->
+        <div class="tool-card">
+          <div class="tool-header">
+            <span class="tool-icon">🎂</span>
+            <h3>Age Calculator</h3>
+          </div>
+          <div class="tool-body">
+            <label>Date of Birth</label>
+            <input type="date" id="age-dob" value="1990-06-15" />
+            <div class="result-box" id="age-result">Loading…</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- AD MID 2 -->
+    <div class="ad-slot">
+      <div class="ad-placeholder">Advertisement</div>
+    </div>
+
+    <!-- SECTION: TEXT TOOLS -->
+    <section id="text">
+      <h2 class="section-title">Text Tools</h2>
+      <div class="tools-grid tools-grid-wide">
+
+        <!-- WORD COUNTER -->
+        <div class="tool-card">
+          <div class="tool-header">
+            <span class="tool-icon">📝</span>
+            <h3>Word & Character Counter</h3>
+          </div>
+          <div class="tool-body">
+            <textarea id="wc-text" rows="5" placeholder="Type or paste your text here…">The quick brown fox jumps over the lazy dog.</textarea>
+            <div class="stats-row">
+              <div class="stat-pill"><span id="wc-words">9</span><label>Words</label></div>
+              <div class="stat-pill"><span id="wc-chars">44</span><label>Chars</label></div>
+              <div class="stat-pill"><span id="wc-chars-ns">36</span><label>No spaces</label></div>
+              <div class="stat-pill"><span id="wc-sentences">1</span><label>Sentences</label></div>
+              <div class="stat-pill"><span id="wc-read">1</span><label>Min read</label></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CASE CONVERTER -->
+        <div class="tool-card">
+          <div class="tool-header">
+            <span class="tool-icon">Aa</span>
+            <h3>Text Case Converter</h3>
+          </div>
+          <div class="tool-body">
+            <textarea id="case-input" rows="4" placeholder="Enter text here…">Hello World, this is a test sentence.</textarea>
+            <div class="btn-row">
+              <button onclick="convertCase('upper')">UPPER</button>
+              <button onclick="convertCase('lower')">lower</button>
+              <button onclick="convertCase('title')">Title Case</button>
+              <button onclick="convertCase('sentence')">Sentence case</button>
+            </div>
+            <div class="copy-row">
+              <textarea id="case-output" rows="3" readonly></textarea>
+              <button class="copy-btn" onclick="copyText('case-output')">Copy ↗</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>⬡ ToolBox — Free tools for everyone · <a href="#">Privacy</a> · <a href="#">About</a></p>
+      <p class="footer-note">All calculations are performed locally in your browser. No data is stored or sent.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

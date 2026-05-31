@@ -1,0 +1,16 @@
+{
+  "name": "toolbox-free-tools",
+  "version": "1.0.0",
+  "description": "Free online tools website — converters, calculators, text utilities",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
